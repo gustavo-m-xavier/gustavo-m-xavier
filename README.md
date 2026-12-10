@@ -1,125 +1,73 @@
-<h1 align="left">About Me</h1>
+<h1 align="left">Hi there, I'm Gustavo Xavier 👋</h1>
 
-###
+<p align="left">
+  <strong>Full-Stack Software Engineer</strong> with hands-on experience building scalable web applications, automating workflows, and integrating industrial data systems. Currently working with <strong>Python (FastAPI)</strong>, <strong>TypeScript</strong>, <strong>Angular</strong>, and <strong>Cloud/IaC (Azure & Terraform)</strong>.
+</p>
 
-<p align="left">Fullstack Developer looking for challenges that drive personal and professional growth. Continuously seeking opportunities to expand my knowledge across various areas of IT.</p>
+- 🔭 **Currently working on:** Full-stack solutions & industrial data integration (Cognite Data Fusion & GraphQL) at **Radix**.
+- 🌱 **Building next:** Side projects focused on SaaS architecture, cloud automation, and modern web ecosystems.
+- 🎓 **Background:** Computer Science undergrad with 2.5+ years of production experience across the full SDLC.
 
-###
+---
 
-<h1 align="left">Languages</h1>
 
-###
+## 💻 Tech Stack
 
+### Languages
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java" />
 </div>
 
-###
-
-<h1 align="left">Frameworks/Librarys</h1>
-
-###
-
+### Frameworks & Libraries
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img src="https://skillicons.dev/icons?i=fastapi,angular,react,nodejs,spring,tailwind" />
 </div>
 
-###
-
-<h1 align="left">Databases</h1>
-
-###
-
+### Databases, Cloud & DevOps
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,azure,terraform,docker,githubactions,linux,git,github" />
 </div>
 
-###
-
-<h1 align="left">Tools / DevOps</h1>
-
-###
-
+### Tools & Technologies
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="40" alt="terraform logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
+  <img src="https://skillicons.dev/icons?i=html,css,vscode,idea,bash" />
 </div>
 
-###
-
-<h1 align="left">Cloud / Systems</h1>
-
-###
-
+### Other Technologies
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cognite%20Data%20Fusion-00AEEF?style=for-the-badge&logoColor=white" />
 </div>
 
-###
+---
 
-<h1 align="left">Web</h1>
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-</div>
-
-###
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gustavo-m-xavier&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=gustavo-m-xavier&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=gustavo-m-xavier&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gustavo-m-xavier&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=gustavo-m-xavier&show_icons=true&theme=tokyonight&include_all_commits=true" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gustavo-m-xavier&layout=compact&theme=tokyonight&langs_count=8" />
 </div>
 
-###
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=gustavo-m-xavier&theme=tokyonight" />
+</div>
 
-<h1 align="left">Find Me</h1>
+<br/>
 
-###
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=gustavo-m-xavier&color=blueviolet&style=flat-square&label=Profile+Views" />
+</div>
+
+---
+
+### 🤝 Connect with Me
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/gustavo-xavier-li" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="gustavo.m.x.dev@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
+  <a href="mailto:gustavo.m.x.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </div>
-
-###
